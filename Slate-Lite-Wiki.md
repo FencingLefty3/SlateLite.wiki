@@ -1,6 +1,6 @@
 ## Lists
 
-*Lists* are Slate's version of todos/tasks. Lists are made up of **points**, or bullets.
+*Lists* are Slate's version of to-do's/tasks. Lists are made up of **points**, or bullets.
 
 ## Writes
 
@@ -14,4 +14,4 @@ Tags can be applied to lines and points.
 
 ## Export/Import
 
-Comming Soon!
+Coming Soon!
