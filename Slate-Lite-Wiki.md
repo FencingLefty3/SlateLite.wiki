@@ -1,5 +1,3 @@
-# Slate Lite Wiki
-
 ## Lists
 
 *Lists* are Slate's version of todos/tasks. Lists are made up of **points**, or bullets.
