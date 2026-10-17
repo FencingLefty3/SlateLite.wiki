@@ -10,8 +10,6 @@
 
 Tags can be applied to lines and points. 
 
-## Settings
+## Index (Productivity Score)
 
-## Export/Import
-
-Coming Soon!
+*Index* is is a score that increases when you complete tasks. Get more points when finishing tasks on time. Late tasks give less points. Points earned more that 30 days ago are removed from the count.
